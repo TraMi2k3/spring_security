@@ -2,6 +2,7 @@ package com.example.sercurity.configuration;
 
 import java.io.IOException;
 
+import com.fasterxml.jackson.databind.ObjectMapper;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
@@ -12,7 +13,6 @@ import org.springframework.security.web.AuthenticationEntryPoint;
 
 import com.example.sercurity.dto.request.ApiResponse;
 import com.example.sercurity.exception.ErrorCode;
-import tools.jackson.databind.ObjectMapper;
 
 public class JwtAuthenticationEntryPoint implements AuthenticationEntryPoint {
     @Override
